@@ -1,0 +1,36 @@
+body {
+  max-width: 680px;
+  margin: 32px auto;
+  padding: 0 20px;
+  background: #1f1f1f;
+  color: #f3eee3;
+  font: 1rem Roboto, Arial, sans-serif;
+}
+
+a {
+  color: #9cdcfe; 
+}
+
+nav a { 
+  display: inline-block; margin: 6px 16px 0 0; 
+}
+
+h1 { 
+  margin: 0 0 12px; 
+}
+
+h2, h3 { 
+  margin: 30px 0 12px; 
+}
+
+p, ul, li { 
+  margin: 15px 0; 
+}
+
+ul { 
+  padding-left: 24px; 
+}
+
+section { 
+  margin-top: 32px; border-top: 1px solid #424242; 
+}
